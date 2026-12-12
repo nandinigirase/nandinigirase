@@ -105,12 +105,6 @@ The icons below link to the technologies’ official sites or documentation.
 - Deepen my understanding of application development and databases
 - Prepare for software development internships and future placements
 
-## Continuous Learning & Career Development
-
-**Grow with new skills — upskill for your next career opportunity.**
-
-I use [Coursera](https://www.coursera.org/) as a learning platform to explore structured courses and develop career-relevant skills at my own pace. This is a learning goal, not a claim of completed courses or certifications; I’ll share course achievements here only when earned.
-
 ## Connect
 
 I’m glad to connect with other learners and developers.
@@ -120,8 +114,6 @@ I’m glad to connect with other learners and developers.
 
 <div align="center">
 
-![Profile views](https://komarev.com/ghpvc/?username=nandinigirase&style=flat-square&color=00D9FF&label=PROFILE+VIEWS)
-
-<sub>Dynamic visuals are served by external providers, including Capsule Render, Readme Typing SVG, Shields.io, GitHub Readme Stats, Streak Stats, ghchart, and Komarev. Their availability and display may change independently of this repository.</sub>
+<sub>Dynamic visuals are served by external providers, including Capsule Render, Readme Typing SVG, Shields.io, GitHub Readme Stats, Streak Stats, and ghchart. Their availability and display may change independently of this repository.</sub>
 
 </div>

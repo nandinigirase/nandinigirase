@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:30105F,100:00D9FF&height=210&section=header&text=Nandini%20Girase&font=Allura&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Aspiring%20Software%20Developer%20%7C%20BCA%20Student&descAlignY=58&descSize=16" alt="Nandini Girase — Aspiring Software Developer and BCA Student" width="100%" loading="eager" draggable="false">
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=19&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Core+Programming+Learner;Web+Development+Enthusiast;Learning+by+Building+Projects" alt="Core programming learner · Web development enthusiast · Learning by building projects" draggable="false">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:30105F,100:00D9FF&height=210&section=header&text=Nandini%20Girase&font=Allura&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Aspiring%20Software%20Developer%20%7C%20BCA%20Student%20%7C%20Core%20Programming%20Learner&descAlignY=58&descSize=14" alt="Nandini Girase — Aspiring Software Developer, BCA Student, and Core Programming Learner" width="100%" loading="eager" draggable="false">
 
 [![GitHub](https://img.shields.io/badge/GitHub-nandinigirase-181717?style=for-the-badge&logo=github)](https://github.com/nandinigirase)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nandini-girase-b6b3b7443/)

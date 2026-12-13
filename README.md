@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Nandini+Girase" alt="Typing animation showing Nandini Girase" draggable="false">
+
 [![GitHub](https://img.shields.io/badge/GitHub-nandinigirase-181717?style=for-the-badge&logo=github)](https://github.com/nandinigirase)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nandini-girase-b6b3b7443/)
 
